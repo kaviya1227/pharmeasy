@@ -1,0 +1,26 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+#feablogsCon{
+
+
+    display: grid;
+    grid-template-columns: minmax(300px,1fr) 1fr;
+    gap: 10px;
+   
+
+
+
+    .oral{
+        width: 250px;
+        height: 100px;
+        background-color: aqua;
+    }
+
+    
+}
+
+   
